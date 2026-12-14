@@ -3,10 +3,6 @@
 
 A fun number guessing game built with Python!
 
-## 🎮 Play the Game Online
-
-👉 **[Click here to Play!](https://number-guessing-game--ommnayak010.replit.app)**
-
 ## 📖 How to Play
 
 1. The computer picks a secret number between **1 and 100**
